@@ -1,7 +1,7 @@
 {
   "leetcode": {
     "easy": 1,
-    "hard": 0,
+    "hard": 1,
     "medium": 2,
     "shas": {
       "0001-two-sum": {
@@ -12,8 +12,11 @@
       },
       "0904-fruit-into-baskets": {
         "0904-fruit-into-baskets.py": "1e382602050806ad6bb7a6b723a33dce3bd760eb"
+      },
+      "0076-minimum-window-substring": {
+        "0076-minimum-window-substring.py": "07f08ba0dafcebf8c8520081e3d0509b14b5e7b9"
       }
     },
-    "solved": 3
+    "solved": 4
   }
 }
