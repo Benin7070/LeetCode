@@ -14,8 +14,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem |
 | ------- |
 | [0001-two-sum](https://github.com/Benin7070/LeetCode/tree/main/0001-two-sum) |
+| [0076-minimum-window-substring](https://github.com/Benin7070/LeetCode/tree/main/0076-minimum-window-substring) |
+| [0076-minimum-window-substring](https://github.com/Benin7070/LeetCode/tree/main/0076-minimum-window-substring) |
+| [0076-minimum-window-substring](https://github.com/Benin7070/LeetCode/tree/main/0076-minimum-window-substring) |
 | [0424-lo
 | [0424-lo
+| [0424-lo
+| [0424-lo
+| [0424-lo
+| [0424-lo
+| [0424-longest-repeating-character-replacement](https://github.com/Benin7070/LeetCode/tree/main/0424-longest-repeating-character-replacement) |
 | [0424-longest-repeating-character-replacement](https://github.com/Benin7070/LeetCode/tree/main/0424-longest-repeating-character-replacement) |
 | [0424-longest-repeating-character-replacement](https://github.com/Benin7070/LeetCode/tree/main/0424-longest-repeating-character-replacement) |
 | [0424-longest-repeating-character-replacement](https://github.com/Benin7070/LeetCode/tree/main/0424-longest-repeating-character-replacement) |
@@ -28,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 | Problem |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/Benin7070/LeetCode/tree/main/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/Benin7070/LeetCode/tree/main/0424-longest-repeating-character-replacement) |
 
 <!---LeetCode Topics End-->
