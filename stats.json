@@ -2,10 +2,13 @@
   "leetcode": {
     "easy": 1,
     "hard": 1,
-    "medium": 2,
+    "medium": 3,
     "shas": {
       "0001-two-sum": {
         "0001-two-sum.py": "a048ed3f1298f0f5abe03e5603d6bb38cab2bd92"
+      },
+      "0076-minimum-window-substring": {
+        "0076-minimum-window-substring.py": "07f08ba0dafcebf8c8520081e3d0509b14b5e7b9"
       },
       "0424-longest-repeating-character-replacement": {
         "0424-longest-repeating-character-replacement.py": "6628d1ecf8597baf4d29a7b9a1702ae48265701e"
@@ -13,10 +16,10 @@
       "0904-fruit-into-baskets": {
         "0904-fruit-into-baskets.py": "1e382602050806ad6bb7a6b723a33dce3bd760eb"
       },
-      "0076-minimum-window-substring": {
-        "0076-minimum-window-substring.py": "07f08ba0dafcebf8c8520081e3d0509b14b5e7b9"
+      "1248-count-number-of-nice-subarrays": {
+        "1248-count-number-of-nice-subarrays.py": "b4d77c42f3c1173215dd6d01a68f6f09c7c22dc6"
       }
     },
-    "solved": 4
+    "solved": 5
   }
 }
