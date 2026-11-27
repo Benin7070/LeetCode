@@ -9,7 +9,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem |
 | ------- |
 | [0001-two-sum](https://github.com/Benin7070/LeetCode/tree/m
-| [1248-count-number-of-nice-subarrays](https://github.com/Benin7070/LeetCode/tree/main/1248-count-number-of-nice-subarrays) |
+| [0733-flood-fill](https://github.com/Benin7070/LeetCode/tree/main/0733-flood-fill) |
+| [1248-count-number-of-nice-subarrays](https://github.com/Benin7070/LeetCode/tree/main/1248-count-number-o
+
+## Breadth-First Search
+| Problem |
+| ------- |
+| [0733-flood-fill](https://github.com/Benin7070/LeetCode/tree/main/0733-flood-fill) |
+
+## Depth-First Search
+| Problem |
+| ------- |
+| [0733-flood-fill](https://github.com/Benin7070/LeetCode/tree/main/0733-flood-fill) |
 
 ## Hash Table
 | Problem |
@@ -54,6 +65,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem |
 | ------- |
 | [1248-count-number-of-nice-subarrays](https://github.com/Benin7070/LeetCode/tree/main/1248-count-number-of-nice-subarrays) |
+
+## Matrix
+| Problem |
+| ------- |
+| [0733-flood-fill](https://github.com/Benin7070/LeetCode/tree/main/0733-flood-fill) |
 
 ## Prefix Sum
 | Problem |
