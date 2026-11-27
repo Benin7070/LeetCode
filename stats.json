@@ -1,6 +1,6 @@
 {
   "leetcode": {
-    "easy": 1,
+    "easy": 2,
     "hard": 1,
     "medium": 3,
     "shas": {
@@ -18,8 +18,11 @@
       },
       "1248-count-number-of-nice-subarrays": {
         "1248-count-number-of-nice-subarrays.py": "b4d77c42f3c1173215dd6d01a68f6f09c7c22dc6"
+      },
+      "0733-flood-fill": {
+        "0733-flood-fill.py": "2bce2b2221f3339ca3b3a49bfa5d59d80c19ec44"
       }
     },
-    "solved": 5
+    "solved": 6
   }
 }
