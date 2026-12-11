@@ -22,6 +22,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0733-flood-fill](https://github.com/Benin7070/LeetCode/tree/main/0733-flood-fill) |
 
+## Design
+| Problem |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/Benin7070/LeetCode/tree/main/0225-implement-stack-using-queues) |
+
 ## Hash Table
 | Problem |
 | ------- |
@@ -76,10 +81,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1248-count-number-of-nice-subarrays](https://github.com/Benin7070/LeetCode/tree/main/1248-count-number-of-nice-subarrays) |
 
+## Queue
+| Problem |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/Benin7070/LeetCode/tree/main/0225-implement-stack-using-queues) |
+
 ## Sliding Window
 | Problem |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/Benin7070/LeetCode/tree/main/0424-longest-repeating-character-replacement) |
+
+## Stack
+| Problem |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/Benin7070/LeetCode/tree/main/0225-implement-stack-using-queues) |
 
 ## String
 | Problem |
