@@ -1,6 +1,6 @@
 {
   "leetcode": {
-    "easy": 2,
+    "easy": 3,
     "hard": 1,
     "medium": 3,
     "shas": {
@@ -13,16 +13,19 @@
       "0424-longest-repeating-character-replacement": {
         "0424-longest-repeating-character-replacement.py": "6628d1ecf8597baf4d29a7b9a1702ae48265701e"
       },
+      "0733-flood-fill": {
+        "0733-flood-fill.py": "2bce2b2221f3339ca3b3a49bfa5d59d80c19ec44"
+      },
       "0904-fruit-into-baskets": {
         "0904-fruit-into-baskets.py": "1e382602050806ad6bb7a6b723a33dce3bd760eb"
       },
       "1248-count-number-of-nice-subarrays": {
         "1248-count-number-of-nice-subarrays.py": "b4d77c42f3c1173215dd6d01a68f6f09c7c22dc6"
       },
-      "0733-flood-fill": {
-        "0733-flood-fill.py": "2bce2b2221f3339ca3b3a49bfa5d59d80c19ec44"
+      "0225-implement-stack-using-queues": {
+        "0225-implement-stack-using-queues.py": "a203f864adad63311e86d0edb8e7d837ba97f02b"
       }
     },
-    "solved": 6
+    "solved": 7
   }
 }
