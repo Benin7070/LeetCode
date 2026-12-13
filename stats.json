@@ -2,13 +2,16 @@
   "leetcode": {
     "easy": 3,
     "hard": 1,
-    "medium": 3,
+    "medium": 4,
     "shas": {
       "0001-two-sum": {
         "0001-two-sum.py": "a048ed3f1298f0f5abe03e5603d6bb38cab2bd92"
       },
       "0076-minimum-window-substring": {
         "0076-minimum-window-substring.py": "07f08ba0dafcebf8c8520081e3d0509b14b5e7b9"
+      },
+      "0225-implement-stack-using-queues": {
+        "0225-implement-stack-using-queues.py": "a203f864adad63311e86d0edb8e7d837ba97f02b"
       },
       "0424-longest-repeating-character-replacement": {
         "0424-longest-repeating-character-replacement.py": "6628d1ecf8597baf4d29a7b9a1702ae48265701e"
@@ -22,10 +25,10 @@
       "1248-count-number-of-nice-subarrays": {
         "1248-count-number-of-nice-subarrays.py": "b4d77c42f3c1173215dd6d01a68f6f09c7c22dc6"
       },
-      "0225-implement-stack-using-queues": {
-        "0225-implement-stack-using-queues.py": "a203f864adad63311e86d0edb8e7d837ba97f02b"
+      "0735-asteroid-collision": {
+        "0735-asteroid-collision.py": "30bdf4d4830373c2571cffe49655c26429832620"
       }
     },
-    "solved": 7
+    "solved": 8
   }
 }
