@@ -2,7 +2,7 @@
   "leetcode": {
     "easy": 3,
     "hard": 1,
-    "medium": 4,
+    "medium": 5,
     "shas": {
       "0001-two-sum": {
         "0001-two-sum.py": "a048ed3f1298f0f5abe03e5603d6bb38cab2bd92"
@@ -19,16 +19,19 @@
       "0733-flood-fill": {
         "0733-flood-fill.py": "2bce2b2221f3339ca3b3a49bfa5d59d80c19ec44"
       },
+      "0735-asteroid-collision": {
+        "0735-asteroid-collision.py": "30bdf4d4830373c2571cffe49655c26429832620"
+      },
       "0904-fruit-into-baskets": {
         "0904-fruit-into-baskets.py": "1e382602050806ad6bb7a6b723a33dce3bd760eb"
       },
       "1248-count-number-of-nice-subarrays": {
         "1248-count-number-of-nice-subarrays.py": "b4d77c42f3c1173215dd6d01a68f6f09c7c22dc6"
       },
-      "0735-asteroid-collision": {
-        "0735-asteroid-collision.py": "30bdf4d4830373c2571cffe49655c26429832620"
+      "0907-sum-of-subarray-minimums": {
+        "0907-sum-of-subarray-minimums.py": "55a1bd0d7b21f8ad80ff8161763edcd167b0d226"
       }
     },
-    "solved": 8
+    "solved": 9
   }
 }
